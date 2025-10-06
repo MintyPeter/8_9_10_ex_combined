@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Web Colors, More Fonts, and the Box Model</title>
+    <style>
+
+        @font-face {
+            font-family: 'Borel';
+            src: url("fonts/Borel-Regular.ttf");
+        format("truetype");
+        }
+
+        @font-face {
+            font-family: 'Pacifico';
+            src: url("fonts/Pacifico/Pacifico-Regular.ttf");
+        format("truetype");
+        }
+
+        @font-face {
+            font-family: 'Courgette';
+            src: url("fonts/Courgette/Courgette-Regular.ttf");
+        format("truetype");
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            font-size: 12px;
+            /*box-sizing: border-box;*/
+            /*box-sizing: content-box;*/
+        }
+
+        body {
+            background-image: linear-gradient(#A9B36E, #6D6942);
+            background-repeat: no-repeat;
+        }
+
+        div {
+            position: relative;
+            margin: 0 auto;
+            width: 800px;
+            height: 250vh;
+            color: white;
+            background: rgb(120, 128, 66);
+            border: 15px solid black;
+        }
+
+        .box_01 {
+            width: 300px;
+            height: 200px;
+            margin: 25px auto;
+            background: #9BA747;
+            border: 1px solid black;
+            border-radius: 25px 10px 5px 40px;
+            font-family: Borel, cursive, sans-serif;
+        }
+
+        .box_02 {
+            width: 300px;
+            height: 200px;
+            margin: 25px auto;
+            background: rgb(158, 179, 108);
+            border: 1px solid black;
+            border-radius: 20px 10px;
+            font-family: Pacifico, cursive, sans-serif;
+        }
+
+        .box_03 {
+            width: 300px;
+            height: 200px;
+            margin: 25px auto;
+            background: rgba(169, 179, 110, 1);
+            border: 1px solid black;
+            border-radius: 15px;
+            font-family: Courgette, cursive, sans-serif;
+        }
+
+        p {
+            padding: 20px;
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+        }
+
+    </style>
+</head>
+<body>
+<div>
+    <div class="box_01">
+        <p>
+            #9BA747. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor
+        </p>
+    </div>
+
+    <div class="box_02">
+        <p>
+            rgb(158, 179, 108). Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor
+        </p>
+    </div>
+
+    <div class="box_03">
+        <p>
+            rgba(169, 179, 110, 1). Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor
+        </p>
+    </div>
+</div>
+</body>
+</html>
